@@ -1,10 +1,12 @@
+
+
 # Better CSS Syntax for Vim
 
 Highlights for full CSS2, most of HTML5 & CSS3 properties (include prefix like -moz-).
 
 __Preview:__
 
-Molokai sheme:
+Molokai scheme:
 
 ![Molokai](https://img.skitch.com/20120531-nt3x6qcgkjj7huarpfsh65cmph.jpg)
 
